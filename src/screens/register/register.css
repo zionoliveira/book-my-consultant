@@ -1,0 +1,66 @@
+/* register.css */
+
+.register-form-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.register-form-container h2 {
+  text-align: center;
+  color: #6a1b9a; /* Deep purple */
+  margin-bottom: 20px;
+}
+
+.MuiFormControl-root {
+  margin-bottom: 20px;
+}
+
+.MuiInputLabel-root {
+  color: #333;
+  font-weight: 500;
+}
+
+.MuiInputBase-input {
+  padding: 10px 0;
+}
+
+.MuiFormHelperText-root {
+  color: red;
+  font-size: 0.8rem;
+}
+
+.MuiButton-root {
+  margin-top: 10px;
+  height: 45px;
+  font-weight: bold;
+  font-size: 1rem;
+  text-transform: none;
+  background-color: #3f51b5; /* MUI primary color */
+}
+
+.MuiButton-root:hover {
+  background-color: #303f9f;
+}
+
+.unique-floating-error-box {
+  margin-top: 10px;
+  text-align: center;
+  color: red;
+}
+
+.unique-error-message {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 400px) {
+  .register-form-container {
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+  }
+}
